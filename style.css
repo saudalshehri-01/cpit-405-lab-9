@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f2f5f8; color: #1d2938; font: 1rem/1.5 system-ui, sans-serif; }
+main { max-width: 760px; margin: 2rem auto; padding: 0 1rem; }
+h1 { line-height: 1.15; }
+label { display: block; font-weight: 600; margin-top: .65rem; }
+input, button, select { font: inherit; padding: .5rem; border: 1px solid #8799ac; border-radius: .35rem; }
+input, select { width: 100%; background: white; }
+button { background: #1f5586; border-color: #1f5586; color: white; margin-top: .75rem; cursor: pointer; }
+button:disabled { opacity: .55; cursor: default; }
+a { color: #184c7a; }
+nav a + a { margin-left: 1rem; }
+img { width: 100%; height: auto; border-radius: .35rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: .8rem; }
+article, figure { margin: 0; border: 1px solid #cbd5df; padding: .75rem; border-radius: .5rem; background: white; }
+a { overflow-wrap: anywhere; }
